@@ -1,0 +1,7 @@
+lxml==6.1.1
+Pillow==13.0.0
+pypdf==6.21.4
+pypdfium2==5.15.2
+ctranslate2==4.9.2
+sentencepiece==0.2.1
+langdetect==1.0.9

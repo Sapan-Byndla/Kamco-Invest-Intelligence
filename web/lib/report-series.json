@@ -1,0 +1,27 @@
+[
+  {"en":"Daily Reports","ar":"التقارير اليومية","series":[
+    {"id":457,"en":"Kuwait Market Daily Report","ar":"تقرير سوق الكويت اليومي"},
+    {"id":456,"en":"MENA Markets Daily Report","ar":"التقرير اليومي لأسواق الشرق الأوسط وشمال أفريقيا"}]},
+  {"en":"Economic Reports","ar":"التقارير الاقتصادية","series":[
+    {"id":477,"en":"GCC Economic Quarterly Report","ar":"التقرير الاقتصادي الفصلي لدول مجلس التعاون الخليجي"},
+    {"id":476,"en":"GCC Economic Report","ar":"التقرير الاقتصادي لدول مجلس التعاون الخليجي"}]},
+  {"en":"Equity Research","ar":"بحوث الأسهم","series":[
+    {"id":472,"en":"Equity Research","ar":"بحوث الأسهم"}]},
+  {"en":"Kuwait Corporate Earnings Announcement","ar":"إعلانات أرباح الشركات الكويتية","series":[
+    {"id":479,"en":"Kuwait Corporate Earnings Announcement","ar":"إعلانات أرباح الشركات الكويتية"}]},
+  {"en":"Market Reports","ar":"تقارير الأسواق","series":[
+    {"id":461,"en":"GCC Corporate Profit Quarterly Report","ar":"التقرير الفصلي لأرباح الشركات الخليجية"},
+    {"id":462,"en":"GCC Fixed Income Monthly Chartbook","ar":"الرسوم البيانية الشهرية للدخل الثابت الخليجي"},
+    {"id":459,"en":"GCC Markets Monthly Report","ar":"التقرير الشهري لأسواق دول مجلس التعاون الخليجي"},
+    {"id":460,"en":"MENA Markets Monthly Databank","ar":"قاعدة البيانات الشهرية لأسواق الشرق الأوسط وشمال أفريقيا"}]},
+  {"en":"Sector Reports","ar":"تقارير القطاعات","series":[
+    {"id":465,"en":"Aviation Sector","ar":"قطاع الطيران"},
+    {"id":467,"en":"Banking Sector","ar":"القطاع المصرفي"},
+    {"id":468,"en":"Fixed Income Research","ar":"بحوث الدخل الثابت"},
+    {"id":464,"en":"Oil Market Monthly Report","ar":"التقرير الشهري لسوق النفط"},
+    {"id":466,"en":"Real Estate Sector","ar":"القطاع العقاري"},
+    {"id":470,"en":"SME Sector","ar":"قطاع المشروعات الصغيرة والمتوسطة"},
+    {"id":469,"en":"Telecom Sector","ar":"قطاع الاتصالات"}]},
+  {"en":"Technical Analysis","ar":"التحليل الفني","series":[
+    {"id":474,"en":"Technical Analysis","ar":"التحليل الفني"}]}
+]

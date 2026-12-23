@@ -1,0 +1,14 @@
+{
+  "energy": {"en": "Energy", "ar": "الطاقة"},
+  "basic-materials": {"en": "Basic Materials", "ar": "المواد الأساسية"},
+  "industrials": {"en": "Industrials", "ar": "الصناعات"},
+  "consumer": {"en": "Consumer", "ar": "السلع والخدمات الاستهلاكية"},
+  "health-care": {"en": "Health Care", "ar": "الرعاية الصحية"},
+  "telecommunications": {"en": "Telecommunications", "ar": "الاتصالات"},
+  "banks": {"en": "Banks", "ar": "البنوك"},
+  "insurance": {"en": "Insurance", "ar": "التأمين"},
+  "real-estate": {"en": "Real Estate", "ar": "العقار"},
+  "financial-services": {"en": "Financial Services", "ar": "الخدمات المالية"},
+  "technology": {"en": "Technology", "ar": "التكنولوجيا"},
+  "utilities": {"en": "Utilities", "ar": "المرافق العامة"}
+}

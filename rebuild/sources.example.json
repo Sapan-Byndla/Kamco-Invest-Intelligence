@@ -1,0 +1,41 @@
+{
+  "version": 4,
+  "news_edition": {
+    "market_closes": { "enabled": false, "public_daily_feeds": [] }
+  },
+  "sources": [
+    {
+      "id": "example",
+      "publisher": "Example publisher",
+      "publisher_url": "https://publisher.example/",
+      "desk": "market",
+      "allocation_market": "KW",
+      "source_type": "press",
+      "route_type": "rss",
+      "routes": ["https://publisher.example/feed"],
+      "enabled": false,
+      "permissions": {
+        "collect_listing": "unknown",
+        "collect_article": "unknown",
+        "store_headline": "unknown",
+        "display_headline": "unknown",
+        "store_body": "unknown",
+        "display_body": "unknown",
+        "fetch_photo": "unknown",
+        "cache_photo": "unknown",
+        "display_photo": "unknown"
+      },
+      "morning_reader": {
+        "route": "https://publisher.example/feed",
+        "cache_days": 1,
+        "content": { "body": false, "photo": false, "basis": "unconfigured" }
+      }
+    }
+  ],
+  "group_news": {
+    "archive_from": "2026-01-01",
+    "entities": [],
+    "direct_publishers": [],
+    "exclude_official_domains_and_subdomains": []
+  }
+}

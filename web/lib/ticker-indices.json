@@ -1,0 +1,10 @@
+[
+  {"name":"Kuwait Premier Market Index","venue":"Boursa Kuwait","en":"Kuwait · Premier","ar":"الكويت · السوق الأول","tradingView":"KSE:BKP"},
+  {"name":"Kuwait All Share Index","venue":"Boursa Kuwait","en":"Kuwait · All Share","ar":"الكويت · السوق العام","tradingView":"KSE:BKA"},
+  {"name":"TADAWUL All Share Index","venue":"Saudi Tadawul","en":"Saudi Arabia · TASI","ar":"السعودية · تاسي"},
+  {"name":"DFM General Index","venue":"Dubai Financial Market","en":"Dubai · DFM","ar":"دبي · المؤشر العام"},
+  {"name":"FTSE ADX General Index","venue":"Abu Dhabi Securities Exchange","en":"Abu Dhabi · ADX","ar":"أبوظبي · المؤشر العام"},
+  {"name":"QE 20 Index","venue":"Qatar Exchange","en":"Qatar · QE 20","ar":"قطر · مؤشر 20"},
+  {"name":"Bahrain All Share","venue":"Bahrain Bourse","en":"Bahrain All Share","ar":"البحرين · المؤشر العام"},
+  {"name":"MSX 30 Index","venue":"Muscat Stock Exchange","en":"Oman · MSX 30","ar":"عُمان · مسقط 30"}
+]
